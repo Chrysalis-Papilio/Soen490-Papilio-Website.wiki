@@ -40,7 +40,7 @@ Linked to [AT]
 
 The creation of a business profile is presented in the 1st gif from PAPILIO-43
 
-### PAPILIO-35: Edit an activity
+<!--### PAPILIO-35: Edit an activity
 
 Linked to [AT]
 
@@ -54,4 +54,4 @@ Linked to [AT]
 
 ### PAPILIO-38: Track statistics 
 
-Linked to [AT]
+Linked to [AT]-->
